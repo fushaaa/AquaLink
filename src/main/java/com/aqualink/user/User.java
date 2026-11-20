@@ -28,4 +28,11 @@ public class User {
 
     @Column(nullable = false)
     private String status = "ACTIVE";
+
+    public User(String publicId, String phoneE164, String passwordHash, String fullName) {
+        this.publicId = publicId;
+        this.phoneE164 = phoneE164;
+        this.passwordHash = passwordHash;
+        this.fullName = fullName;
+    }
 }
